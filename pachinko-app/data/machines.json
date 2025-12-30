@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "CR 大海物語4",
+    "manufacturer": "SANYO",
+    "probability": "1/319.6",
+    "image": "/images/umi4.jpg"
+  },
+  {
+    "id": 2,
+    "name": "P フィーバー戦姫絶唱シンフォギア2",
+    "manufacturer": "SANKYO",
+    "probability": "1/199.8",
+    "image": "/images/symphogear2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "P ぱちんこ AKB48-3 誇りの丘",
+    "manufacturer": "京楽産業.",
+    "probability": "1/319.7",
+    "image": "/images/akb48-3.jpg"
+  }
+]
